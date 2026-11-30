@@ -1,7 +1,21 @@
 {
-  "updated": "2026-11-28T10:27:55+09:00",
+  "updated": "2026-11-30T09:19:11+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "sJ12xxY-1mM",
+      "title": "【 LOL 】つよくなるために…！",
+      "url": "https://www.youtube.com/watch?v=sJ12xxY-1mM",
+      "published": "2026-11-29T23:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sJ12xxY-1mM/hqdefault.jpg"
+    },
+    {
+      "id": "tiKKfnVress",
+      "title": "【 R.E.P.O 】ひさしぶに！たくさんお金稼ぐ！ w/ひさーめ、さとりん",
+      "url": "https://www.youtube.com/watch?v=tiKKfnVress",
+      "published": "2026-11-29T19:06:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tiKKfnVress/hqdefault.jpg"
+    },
     {
       "id": "b1OhOPtLwuI",
       "title": "【 カピバラを整理しよう！ 】かわいいカピバラたちをお片付け！",
@@ -29,20 +43,6 @@
       "url": "https://www.youtube.com/watch?v=BKVjFI_IkfA",
       "published": "2026-11-26T13:25:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/BKVjFI_IkfA/hqdefault.jpg"
-    },
-    {
-      "id": "NkDhgdHS77w",
-      "title": "【 白狼このは生誕祭 】誕生日だああああ！",
-      "url": "https://www.youtube.com/watch?v=NkDhgdHS77w",
-      "published": "2026-11-21T01:02:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NkDhgdHS77w/hqdefault.jpg"
-    },
-    {
-      "id": "Er3rPxB2kxo",
-      "title": "【 切り抜き 】SURGETown 6~9日目いつもの叫びで驚かせてしまう白狼このは",
-      "url": "https://www.youtube.com/watch?v=Er3rPxB2kxo",
-      "published": "2026-11-11T10:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Er3rPxB2kxo/hqdefault.jpg"
     }
   ]
 }
