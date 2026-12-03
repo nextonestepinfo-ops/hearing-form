@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-01T17:32:07+09:00",
+  "updated": "2026-12-04T04:31:34+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "tRxC2WK2HhU",
+      "title": "【 LOL 】つよくなりたい。",
+      "url": "https://www.youtube.com/watch?v=tRxC2WK2HhU",
+      "published": "2026-12-03T18:21:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tRxC2WK2HhU/hqdefault.jpg"
+    },
+    {
+      "id": "A8oJIRpz4lU",
+      "title": "【 LOL 】やり続ければいいことあるよね？",
+      "url": "https://www.youtube.com/watch?v=A8oJIRpz4lU",
+      "published": "2026-12-02T02:34:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A8oJIRpz4lU/hqdefault.jpg"
+    },
+    {
+      "id": "O1cLRaD3mz0",
+      "title": "【 LoL 】LoLも腰も痛すぎて発狂 #shorts",
+      "url": "https://www.youtube.com/shorts/O1cLRaD3mz0",
+      "published": "2026-12-01T23:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O1cLRaD3mz0/hqdefault.jpg"
+    },
     {
       "id": "sJ12xxY-1mM",
       "title": "【 LOL 】つよくなるために…！",
@@ -22,27 +43,6 @@
       "url": "https://www.youtube.com/watch?v=b1OhOPtLwuI",
       "published": "2026-11-27T22:55:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/b1OhOPtLwuI/hqdefault.jpg"
-    },
-    {
-      "id": "J3SqHWNO6SE",
-      "title": "【 potato please 】じゃがいもむきむき！",
-      "url": "https://www.youtube.com/watch?v=J3SqHWNO6SE",
-      "published": "2026-11-27T04:58:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J3SqHWNO6SE/hqdefault.jpg"
-    },
-    {
-      "id": "XmrA9oZ4R30",
-      "title": "【 切り抜き 】SURGETown 最終回",
-      "url": "https://www.youtube.com/watch?v=XmrA9oZ4R30",
-      "published": "2026-11-26T22:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XmrA9oZ4R30/hqdefault.jpg"
-    },
-    {
-      "id": "BKVjFI_IkfA",
-      "title": "【 絨毯を洗うゲーム 】きれいきれいする！",
-      "url": "https://www.youtube.com/watch?v=BKVjFI_IkfA",
-      "published": "2026-11-26T13:25:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BKVjFI_IkfA/hqdefault.jpg"
     }
   ]
 }
