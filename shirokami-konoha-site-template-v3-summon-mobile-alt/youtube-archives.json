@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-04T04:31:34+09:00",
+  "updated": "2026-12-05T09:59:21+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "jTzfXmo0igY",
+      "title": "【 VALORANT 】デスマッチの出会いで大爆笑 #shorts",
+      "url": "https://www.youtube.com/shorts/jTzfXmo0igY",
+      "published": "2026-12-03T22:29:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jTzfXmo0igY/hqdefault.jpg"
+    },
     {
       "id": "tRxC2WK2HhU",
       "title": "【 LOL 】つよくなりたい。",
@@ -36,13 +43,6 @@
       "url": "https://www.youtube.com/watch?v=tiKKfnVress",
       "published": "2026-11-29T19:06:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tiKKfnVress/hqdefault.jpg"
-    },
-    {
-      "id": "b1OhOPtLwuI",
-      "title": "【 カピバラを整理しよう！ 】かわいいカピバラたちをお片付け！",
-      "url": "https://www.youtube.com/watch?v=b1OhOPtLwuI",
-      "published": "2026-11-27T22:55:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b1OhOPtLwuI/hqdefault.jpg"
     }
   ]
 }
