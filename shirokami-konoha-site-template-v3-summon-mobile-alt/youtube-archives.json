@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-07T09:15:37+09:00",
+  "updated": "2026-12-08T15:06:16+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "VEpCCVv6ze0",
+      "title": "【 Reshine 】まったりちるげー",
+      "url": "https://www.youtube.com/watch?v=VEpCCVv6ze0",
+      "published": "2026-12-08T01:39:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VEpCCVv6ze0/hqdefault.jpg"
+    },
+    {
+      "id": "lv1jO1Bl-bY",
+      "title": "【 LOL 】ADC以外もやってみたいかも？",
+      "url": "https://www.youtube.com/watch?v=lv1jO1Bl-bY",
+      "published": "2026-12-07T18:50:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lv1jO1Bl-bY/hqdefault.jpg"
+    },
     {
       "id": "M0wXAG4Z_Mw",
       "title": "【 LoL 】自分の狙撃の才能に驚愕 #shorts",
@@ -29,20 +43,6 @@
       "url": "https://www.youtube.com/watch?v=A8oJIRpz4lU",
       "published": "2026-12-02T02:34:45+00:00",
       "thumbnail": "https://i.ytimg.com/vi/A8oJIRpz4lU/hqdefault.jpg"
-    },
-    {
-      "id": "O1cLRaD3mz0",
-      "title": "【 LoL 】LoLも腰も痛すぎて発狂 #shorts",
-      "url": "https://www.youtube.com/shorts/O1cLRaD3mz0",
-      "published": "2026-12-01T23:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O1cLRaD3mz0/hqdefault.jpg"
-    },
-    {
-      "id": "sJ12xxY-1mM",
-      "title": "【 LOL 】つよくなるために…！",
-      "url": "https://www.youtube.com/watch?v=sJ12xxY-1mM",
-      "published": "2026-11-30T05:39:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sJ12xxY-1mM/hqdefault.jpg"
     }
   ]
 }
