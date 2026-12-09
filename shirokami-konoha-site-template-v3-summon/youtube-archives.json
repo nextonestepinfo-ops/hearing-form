@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-08T15:06:16+09:00",
+  "updated": "2026-12-09T12:45:03+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "9PPcmkCPt3Q",
+      "title": "【 Reshine 】おはようだよ～",
+      "url": "https://www.youtube.com/watch?v=9PPcmkCPt3Q",
+      "published": "2026-12-09T03:26:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9PPcmkCPt3Q/hqdefault.jpg"
+    },
+    {
+      "id": "hVVRKdphjuc",
+      "title": "【 LoL 】怒りを原動力にして大興奮 #shorts",
+      "url": "https://www.youtube.com/shorts/hVVRKdphjuc",
+      "published": "2026-12-08T21:55:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hVVRKdphjuc/hqdefault.jpg"
+    },
     {
       "id": "VEpCCVv6ze0",
       "title": "【 Reshine 】まったりちるげー",
@@ -29,20 +43,6 @@
       "url": "https://www.youtube.com/shorts/jTzfXmo0igY",
       "published": "2026-12-03T22:29:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jTzfXmo0igY/hqdefault.jpg"
-    },
-    {
-      "id": "tRxC2WK2HhU",
-      "title": "【 LOL 】つよくなりたい。",
-      "url": "https://www.youtube.com/watch?v=tRxC2WK2HhU",
-      "published": "2026-12-03T18:21:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tRxC2WK2HhU/hqdefault.jpg"
-    },
-    {
-      "id": "A8oJIRpz4lU",
-      "title": "【 LOL 】やり続ければいいことあるよね？",
-      "url": "https://www.youtube.com/watch?v=A8oJIRpz4lU",
-      "published": "2026-12-02T02:34:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A8oJIRpz4lU/hqdefault.jpg"
     }
   ]
 }
