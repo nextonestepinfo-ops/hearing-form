@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-09T12:45:03+09:00",
+  "updated": "2026-12-11T18:14:34+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "1BN3av42hig",
+      "title": "【 絨毯を洗うゲーム 】絨毯を洗うチルゲームで隕石？ #shorts",
+      "url": "https://www.youtube.com/shorts/1BN3av42hig",
+      "published": "2026-12-10T22:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1BN3av42hig/hqdefault.jpg"
+    },
     {
       "id": "9PPcmkCPt3Q",
       "title": "【 Reshine 】おはようだよ～",
@@ -36,13 +43,6 @@
       "url": "https://www.youtube.com/shorts/M0wXAG4Z_Mw",
       "published": "2026-12-06T22:44:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/M0wXAG4Z_Mw/hqdefault.jpg"
-    },
-    {
-      "id": "jTzfXmo0igY",
-      "title": "【 VALORANT 】デスマッチの出会いで大爆笑 #shorts",
-      "url": "https://www.youtube.com/shorts/jTzfXmo0igY",
-      "published": "2026-12-03T22:29:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jTzfXmo0igY/hqdefault.jpg"
     }
   ]
 }
