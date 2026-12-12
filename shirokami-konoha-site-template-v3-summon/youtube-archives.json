@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-11T18:14:34+09:00",
+  "updated": "2026-12-12T18:36:41+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "3F-HOorIXyk",
+      "title": "【 APEX 】ブロンズですが、夜のためにランクあげたいな！",
+      "url": "https://www.youtube.com/watch?v=3F-HOorIXyk",
+      "published": "2026-12-12T03:26:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3F-HOorIXyk/hqdefault.jpg"
+    },
     {
       "id": "1BN3av42hig",
       "title": "【 絨毯を洗うゲーム 】絨毯を洗うチルゲームで隕石？ #shorts",
@@ -36,13 +43,6 @@
       "url": "https://www.youtube.com/watch?v=lv1jO1Bl-bY",
       "published": "2026-12-07T18:50:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lv1jO1Bl-bY/hqdefault.jpg"
-    },
-    {
-      "id": "M0wXAG4Z_Mw",
-      "title": "【 LoL 】自分の狙撃の才能に驚愕 #shorts",
-      "url": "https://www.youtube.com/shorts/M0wXAG4Z_Mw",
-      "published": "2026-12-06T22:44:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/M0wXAG4Z_Mw/hqdefault.jpg"
     }
   ]
 }
