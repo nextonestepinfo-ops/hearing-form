@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:57:43+09:00",
+  "updated": "2026-12-17T09:06:48+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
     {
@@ -24,13 +24,6 @@
       "thumbnail": "https://i.ytimg.com/vi/X-4ugwR91DM/hqdefault.jpg"
     },
     {
-      "id": "eTerNQr1ujw",
-      "title": "【 APEX 】ランク盛るぞ～！",
-      "url": "https://www.youtube.com/watch?v=eTerNQr1ujw",
-      "published": "2026-12-14T23:57:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eTerNQr1ujw/hqdefault.jpg"
-    },
-    {
       "id": "2pPZn4vSZTg",
       "title": "【 雑談 】12/14 久しぶりの朝雑談！",
       "url": "https://www.youtube.com/watch?v=2pPZn4vSZTg",
@@ -43,6 +36,13 @@
       "url": "https://www.youtube.com/shorts/TqsQ1snQtaw",
       "published": "2026-12-12T23:35:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TqsQ1snQtaw/hqdefault.jpg"
+    },
+    {
+      "id": "YC1Jn_OnPDQ",
+      "title": "【 APEX 】ぴろぴろ家で女子会フルパ！",
+      "url": "https://www.youtube.com/watch?v=YC1Jn_OnPDQ",
+      "published": "2026-12-12T21:57:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YC1Jn_OnPDQ/hqdefault.jpg"
     }
   ]
 }
