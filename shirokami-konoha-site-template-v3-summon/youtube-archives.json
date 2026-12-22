@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-20T06:21:14+09:00",
+  "updated": "2026-12-22T09:38:16+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "gS2wjcEpVh4",
+      "title": "【 LoL 】ソロランクですがどうですかね？",
+      "url": "https://www.youtube.com/watch?v=gS2wjcEpVh4",
+      "published": "2026-12-21T23:16:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gS2wjcEpVh4/hqdefault.jpg"
+    },
+    {
+      "id": "_ukOPbTJSdE",
+      "title": "【 APEX 】カスタムの顔合せ！w/ぶっちー、よあけさん",
+      "url": "https://www.youtube.com/watch?v=_ukOPbTJSdE",
+      "published": "2026-12-21T18:31:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_ukOPbTJSdE/hqdefault.jpg"
+    },
     {
       "id": "_8JQ_O-SbPk",
       "title": "【 BASEBREAD 】一緒に栄養素を勉強していこう！",
@@ -29,20 +43,6 @@
       "url": "https://www.youtube.com/shorts/oZR_YC1_6eg",
       "published": "2026-12-15T09:35:45+00:00",
       "thumbnail": "https://i.ytimg.com/vi/oZR_YC1_6eg/hqdefault.jpg"
-    },
-    {
-      "id": "hrqc9H0W_dI",
-      "title": "【 雑談 】12/15 朝作業したいと思います。",
-      "url": "https://www.youtube.com/watch?v=hrqc9H0W_dI",
-      "published": "2026-12-15T01:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hrqc9H0W_dI/hqdefault.jpg"
-    },
-    {
-      "id": "2pPZn4vSZTg",
-      "title": "【 雑談 】12/14 久しぶりの朝雑談！",
-      "url": "https://www.youtube.com/watch?v=2pPZn4vSZTg",
-      "published": "2026-12-14T17:06:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2pPZn4vSZTg/hqdefault.jpg"
     }
   ]
 }
