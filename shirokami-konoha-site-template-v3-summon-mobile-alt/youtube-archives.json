@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-23T08:09:39+09:00",
+  "updated": "2026-12-25T07:57:50+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "VCbcyB6fcf4",
+      "title": "【 LoL 】生きることの素晴らしさ #shorts",
+      "url": "https://www.youtube.com/shorts/VCbcyB6fcf4",
+      "published": "2026-12-24T09:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VCbcyB6fcf4/hqdefault.jpg"
+    },
     {
       "id": "YUPbkZX_2gI",
       "title": "【 LoL 】初手で大噴火するも大活躍 #shorts",
@@ -36,13 +43,6 @@
       "url": "https://www.youtube.com/shorts/CKfsfoS4bbs",
       "published": "2026-12-17T09:00:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CKfsfoS4bbs/hqdefault.jpg"
-    },
-    {
-      "id": "oZR_YC1_6eg",
-      "title": "【 LoL 】味方の謎のムーブに困惑 #shorts",
-      "url": "https://www.youtube.com/shorts/oZR_YC1_6eg",
-      "published": "2026-12-15T09:35:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oZR_YC1_6eg/hqdefault.jpg"
     }
   ]
 }
