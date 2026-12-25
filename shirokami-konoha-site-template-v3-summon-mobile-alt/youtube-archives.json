@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-25T07:57:50+09:00",
+  "updated": "2026-12-26T07:57:50+09:00",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_nYcejJ7nsVG_ppVLwNHsw",
   "items": [
+    {
+      "id": "udMX27R-f68",
+      "title": "【 LoL 】味方の謎行動に激怒 #shorts",
+      "url": "https://www.youtube.com/shorts/udMX27R-f68",
+      "published": "2026-12-25T09:08:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/udMX27R-f68/hqdefault.jpg"
+    },
     {
       "id": "VCbcyB6fcf4",
       "title": "【 LoL 】生きることの素晴らしさ #shorts",
@@ -36,13 +43,6 @@
       "url": "https://www.youtube.com/watch?v=X-4ugwR91DM",
       "published": "2026-12-17T14:23:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/X-4ugwR91DM/hqdefault.jpg"
-    },
-    {
-      "id": "CKfsfoS4bbs",
-      "title": "【 LoL 】相手にBOT疑惑で事実が発覚 #shorts",
-      "url": "https://www.youtube.com/shorts/CKfsfoS4bbs",
-      "published": "2026-12-17T09:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CKfsfoS4bbs/hqdefault.jpg"
     }
   ]
 }
